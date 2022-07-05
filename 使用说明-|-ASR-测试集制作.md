@@ -8,7 +8,7 @@ ASR 测试集，包含两部分内容：音频文件，以及与之对应的标�
 
 打开模板，可以看到
 
-![](https://iai-frontend-static-1258344699.cos.ap-guangzhou.myqcloud.com/aistudio%20wiki%2Fimage2022-6-28_18-57-10.png)
+![](https://iai-frontend-static-1258344699.cos.ap-guangzhou.myqcloud.com/aistudio%20wiki%2Fimage2022-6-28_18-57-101.png)
 
 该测试集包含 5 个测试样例，共计 6 个文件
 
