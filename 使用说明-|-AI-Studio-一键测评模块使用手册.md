@@ -34,7 +34,7 @@ AI Studio致力于提升AI应用使用体验，目前推出一键测评模块，
 
 ![](https://iai-frontend-static-1258344699.cos.ap-guangzhou.myqcloud.com/aistudio%20wiki%2Fimage2022-6-24_13-47-30.png)
 
-测试集制作，可参见 [使用说明 | ASR 测试集制作](https://github.com/TencentCloudAIGroup/aistudio/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E-%7C-ASR-%E6%B5%8B%E8%AF%95%E9%9B%86%E5%88%B6%E4%BD%9C)
+测试集制作，可参考：[使用说明 | ASR 测试集制作](https://github.com/TencentCloudAIGroup/aistudio/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E-%7C-ASR-%E6%B5%8B%E8%AF%95%E9%9B%86%E5%88%B6%E4%BD%9C)
 
 **b. 提交评测任务**
 
